@@ -1,0 +1,8 @@
+{
+  "country": "ro",
+  "max_per_run": 2,
+  "min_reviews": 100,
+  "min_positive": 0.75,
+  "min_discount": 40,
+  "classic_appids": [3241660, 3527290]
+}
